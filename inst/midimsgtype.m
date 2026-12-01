@@ -163,7 +163,12 @@ classdef midimsgtype
         #classinfo = metaclass(this)
         classinfo = meta.class.fromName('midimsgtype');
         for i = 1:length(classinfo.MethodList)
-          x = classinfo.MethodList{i};
+          # handle cell vs ocject array in octave12
+          if iscell(classinfo.MethodList)
+            x = classinfo.MethodList{i};
+          else
+            x = classinfo.MethodList(i);
+          endif
           # assuming captital letter static funcs are the enum values
           if x.Static && !x.Hidden && x.Name(1) <= 'Z'
             lst{end+1} = x.Name;
