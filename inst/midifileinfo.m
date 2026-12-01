@@ -154,7 +154,7 @@ function mi = midifileinfo(filename)
           track.blockindex = blockidx;
           track.blocksize = blockhdr.blocksize;
           track.blockstart = ftell(fd); 
-          track.blocktype = blockhdr.blocktype
+          track.blocktype = blockhdr.blocktype;
           mi.other{end+1} = track;
         endif
 

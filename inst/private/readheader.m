@@ -20,9 +20,16 @@
 ## @end deftypefn
 
 function h  = readheader (fd)
-  blocktype = char(fread(fd,[1 4],"char"));
-  blocksize = fread(fd,1,"uint32",0, 'ieee-be');
   h = {};
+  blocktype = char(fread(fd,[1 4],"uint8"));
+  if numel(blocktype) < 4
+    return
+  endif
+  if ! all(blocktype >= 0x20 && blocktype < 0x7f)
+    error ("Invalid chunk name '%s' near position %ld", blocktype, ftell(fd));
+  endif
+
+  blocksize = fread(fd,1,"uint32",0, 'ieee-be');
   if !isempty(blocksize)
     h.blocksize = blocksize;
     h.blocktype = blocktype;
