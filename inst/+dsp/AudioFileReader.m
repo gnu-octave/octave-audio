@@ -132,7 +132,7 @@ classdef AudioFileReader < handle
     ReadRange = [1 Inf];
   endproperties
 
-  properties (Static = true, Access = private)
+  properties (Constant = true, Access = private)
     check_filename_value = @(x) ischar(x);
     check_odt_value = @(x) ischar(x) && any (strcmp (x, {'single', 'double', 'int16', 'uint8'}));
     check_playcount_value = @(x) isnumeric(x) && isscalar(x) && x > 0;

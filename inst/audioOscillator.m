@@ -116,7 +116,7 @@ classdef audioOscillator < handle
     OutputDataType = 'double'
   endproperties
 
-  properties (Static = true, Access = private)
+  properties (Constant = true, Access = private)
     # data validation functions
     check_sig_value = @(x) ischar(x) && any (strcmp (x, {'sine', 'square', 'sawtooth'}));
     check_odt_value = @(x) ischar(x) && any (strcmp (x, {'single', 'double'}));
