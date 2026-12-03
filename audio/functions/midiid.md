@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/6_midiid/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midiid"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midiid"><span><code class="def-type">[<var class="var">ctrlid</var>, <var class="var">devname</var>] =</code> <strong class="def-name">midiid</strong> <code class="def-code-arguments">()</code></span></dt>
 <dd><p>Scan for control messages from midi devices to get the id of the device
 </p> 
@@ -71,4 +71,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> mididevinfo, midicontrols.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

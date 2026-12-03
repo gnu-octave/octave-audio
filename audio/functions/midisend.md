@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/8_midisend/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midisend"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midisend"><span><strong class="def-name">midisend</strong> <code class="def-code-arguments">(<var class="var">dev</var>, <var class="var">msg</var>)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-midisend-1"><span><strong class="def-name">midisend</strong> <code class="def-code-arguments">(<var class="var">dev</var>, ...)</code></span></dt>
 <dd><p>Send a midimsg to a midi device
@@ -70,4 +70,4 @@ navigation:
  
 
 <p><strong class="strong">See also:</strong> midimsg, mididevice, midireceive.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

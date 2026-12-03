@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/11_midimsgtype/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midimsgtype"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midimsgtype"><span><strong class="def-name">midimsgtype</strong></span></dt>
 <dd><p>A midimsg type enumeration for values of the midimsg type.
 </p>
@@ -83,4 +83,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> midimsg.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

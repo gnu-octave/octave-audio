@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/6_hz2erb/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - hz2erb"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-hz2erb"><span><code class="def-type"><var class="var">erb</var> =</code> <strong class="def-name">hz2erb</strong> <code class="def-code-arguments">(<var class="var">hz</var>)</code></span></dt>
 <dd><p>Convert hz to equivalent rectangular bandwidth (ERB)
 </p>
@@ -74,4 +74,4 @@ navigation:
 <p>Glasberg and Moore. <cite class="cite">Derivation of Auditory Filter Shapes from Notched-Noise Data.
  Hearing Research. Vol. 47, 1990</cite>
 </p>
-</dd></dl>
+</dd></dl>{% endraw %}

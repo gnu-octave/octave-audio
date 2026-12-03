@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/6_mel2hz/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - mel2hz"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-mel2hz"><span><code class="def-type"><var class="var">hz</var> =</code> <strong class="def-name">mel2hz</strong> <code class="def-code-arguments">(<var class="var">mel</var>)</code></span></dt>
 <dd><p>Convert equivalent mel frequency to Hz.
 </p>
@@ -63,4 +63,4 @@ navigation:
 <p>O&rsquo;Shaghnessy, Douglas. <cite class="cite">Speech Communication: Human and Machine. Reading, MA:
  Addison-Wesley Publishing Company, 1987</cite>
 </p>
-</dd></dl>
+</dd></dl>{% endraw %}

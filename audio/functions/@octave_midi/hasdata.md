@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/@octave_midi/20_octavemidihasdata/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - @octave_midi/hasdata"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-hasdata"><span><code class="def-type"><var class="var">tf</var> =</code> <strong class="def-name">hasdata</strong> <code class="def-code-arguments">(<var class="var">dev</var>)</code></span></dt>
 <dd><p>Return whether there is data available to read
 </p>
@@ -61,4 +61,4 @@ navigation:
 </p>
 
 <p><strong class="strong">See also:</strong> mididevice.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

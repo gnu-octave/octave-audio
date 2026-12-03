@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/10_ismidifile/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - ismidifile"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-ismidifile"><span><code class="def-type"><var class="var">ismidi</var> =</code> <strong class="def-name">ismidifile</strong> <code class="def-code-arguments">(<var class="var">filename</var>)</code></span></dt>
 <dd><p>Check if <var class="var">filename</var> is a midi file.
 </p>
@@ -66,4 +66,4 @@ navigation:
 </p>
 
 <p><strong class="strong">See also:</strong> midifileread, midifilewrite.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

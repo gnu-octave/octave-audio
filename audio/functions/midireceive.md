@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/11_midireceive/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midireceive"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midireceive"><span><code class="def-type"><var class="var">midimsg</var> =</code> <strong class="def-name">midireceive</strong> <code class="def-code-arguments">(<var class="var">dev</var>)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-midireceive-1"><span><code class="def-type"><var class="var">midimsg</var> =</code> <strong class="def-name">midireceive</strong> <code class="def-code-arguments">(<var class="var">dev</var>, <var class="var">maxmsg</var>)</code></span></dt>
 <dd><p>Attempt to receive midi messages from a midi device.
@@ -77,4 +77,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> mididevice, midisend.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

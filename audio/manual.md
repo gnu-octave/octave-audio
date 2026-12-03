@@ -3,7 +3,7 @@ layout: "default"
 permalink: "/manual/"
 title: "Audio Toolkit - Manual"
 pkg_name: "audio"
-version: "2.0.12"
+version: "2.0.13"
 description: "Audio and MIDI Toolbox for GNU Octave"
 navigation:
 - id: "overview"
@@ -27,6 +27,7 @@ navigation:
   name: "&nbsp;&nbsp; Function Reference"
   url: "/manual/#Function-Reference-1"
 ---
+{% raw %}
 <div class="top-level-extent" id="Top">
 <h1 class="top" id="Introduction">Introduction</h1>
 <p>The Audio toolkit is a set of functions for manipulating MIDI devices and files for GNU Octave
@@ -155,7 +156,7 @@ octave-forge using the following command within <abbr class="acronym">GNU</abbr>
 <abbr class="acronym">GNU</abbr> Octave, the package can be installed using the following command within <abbr class="acronym">GNU</abbr> Octave:
 </p>
 <div class="example">
-<pre class="example-preformatted">pkg install audio-2.0.12.tar.gz
+<pre class="example-preformatted">pkg install audio-2.0.13.tar.gz
 </pre></div>
 </div>
 <div class="section-level-extent" id="Loading">
@@ -2111,7 +2112,7 @@ first, please read <a class="url" href="http://www.gnu.org/philosophy/why-not-lg
 <h2 class="unnumbered" id="Index-1">Index</h2>
  
 <div class="printindex cp-printindex">
-<table class="cp-letters-header-printindex"><tr><th>Jump to: &nbsp; </th><td><a class="summary-letter-printindex" href="#Index_cp_letter-A"><b>A</b></a>
+<table class="index-letters-header-printindex cp-letters-header-printindex"><tr><th>Jump to: &nbsp; </th><td><a class="summary-letter-printindex" href="#Index_cp_letter-A"><b>A</b></a>
  &nbsp; 
 <a class="summary-letter-printindex" href="#Index_cp_letter-B"><b>B</b></a>
  &nbsp; 
@@ -2140,88 +2141,87 @@ first, please read <a class="url" href="http://www.gnu.org/philosophy/why-not-lg
 <a class="summary-letter-printindex" href="#Index_cp_letter-W"><b>W</b></a>
  &nbsp; 
 </td></tr></table>
-<table class="cp-entries-printindex">
-<tr><td></td><th class="entries-header-printindex">Index Entry</th><th class="sections-header-printindex">Section</th></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-A">A</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Audio-File-I_002fO">Audio File I/O</a></td><td class="printindex-index-section"><a href="#Audio-File-I_002fO">Audio File I/O</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-audioEnvelope">audioEnvelope</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-AudioFileReader">AudioFileReader</a></td><td class="printindex-index-section"><a href="#Audio-File-I_002fO">Audio File I/O</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-audioOscillator">audioOscillator</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-B">B</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-bark2hz">bark2hz</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Basic-Usage-Overview">Basic Usage Overview</a></td><td class="printindex-index-section"><a href="#Basic-Usage-Overview">Basic Usage Overview</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-C">C</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Conversion-Functionality">Conversion Functionality</a></td><td class="printindex-index-section"><a href="#Basic-Usage-Overview">Basic Usage Overview</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-copyright">copyright</a></td><td class="printindex-index-section"><a href="#Copying">Copying</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-D">D</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Domain-Conversion">Domain Conversion</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-E">E</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Enumerations">Enumerations</a></td><td class="printindex-index-section"><a href="#Enumerations">Enumerations</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-erb2hz">erb2hz</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-F">F</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Function-Reference">Function Reference</a></td><td class="printindex-index-section"><a href="#Function-Reference">Function Reference</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-H">H</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-hasdata">hasdata</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-hz2bark">hz2bark</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-hz2erb">hz2erb</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-hz2mel">hz2mel</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-I">I</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Installing-and-loading">Installing and loading</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-ismidifile">ismidifile</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-L">L</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Loading">Loading</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-M">M</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-mel2hz">mel2hz</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-MIDI-Controller-Interface">MIDI Controller Interface</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-MIDI-Device-Interface">MIDI Device Interface</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-MIDI-File-I_002fO">MIDI File I/O</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-MIDI-Functionality">MIDI Functionality</a></td><td class="printindex-index-section"><a href="#Basic-Usage-Overview">Basic Usage Overview</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midicallback">midicallback</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midicontrols">midicontrols</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-mididevice">mididevice</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-mididevinfo">mididevinfo</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midifileinfo">midifileinfo</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midifileread">midifileread</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midifilewrite">midifilewrite</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midiflush">midiflush</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midiid">midiid</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midimsg">midimsg</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midimsgtype">midimsgtype</a></td><td class="printindex-index-section"><a href="#Enumerations">Enumerations</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midiread">midiread</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midireceive">midireceive</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midisend">midisend</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-midisync">midisync</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-O">O</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Off_002dline-install">Off-line install</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Online-install">Online install</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-P">P</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-phon2sone">phon2sone</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-pinknoise">pinknoise</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-S">S</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-sone2phon">sone2phon</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-sweeptone">sweeptone</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
-<tr><th id="Index_cp_letter-W">W</th></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-warranty">warranty</a></td><td class="printindex-index-section"><a href="#Copying">Copying</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Waveform-Generation">Waveform Generation</a></td><td class="printindex-index-section"><a href="#Basic-Usage-Overview">Basic Usage Overview</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Waveform-Generation-1">Waveform Generation</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
-<tr><td></td><td class="printindex-index-entry"><a href="#index-Windows-install">Windows install</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
-<tr><td colspan="3"><hr></td></tr>
+<table class="index-entries-printindex cp-entries-printindex">
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-A">A</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Audio-File-I_002fO">Audio File I/O</a></td><td class="printindex-index-section"><a href="#Audio-File-I_002fO">Audio File I/O</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-audioEnvelope">audioEnvelope</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-AudioFileReader">AudioFileReader</a></td><td class="printindex-index-section"><a href="#Audio-File-I_002fO">Audio File I/O</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-audioOscillator">audioOscillator</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-B">B</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-bark2hz">bark2hz</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Basic-Usage-Overview">Basic Usage Overview</a></td><td class="printindex-index-section"><a href="#Basic-Usage-Overview">Basic Usage Overview</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-C">C</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Conversion-Functionality">Conversion Functionality</a></td><td class="printindex-index-section"><a href="#Basic-Usage-Overview">Basic Usage Overview</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-copyright">copyright</a></td><td class="printindex-index-section"><a href="#Copying">Copying</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-D">D</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Domain-Conversion">Domain Conversion</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-E">E</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Enumerations">Enumerations</a></td><td class="printindex-index-section"><a href="#Enumerations">Enumerations</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-erb2hz">erb2hz</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-F">F</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Function-Reference">Function Reference</a></td><td class="printindex-index-section"><a href="#Function-Reference">Function Reference</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-H">H</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-hasdata">hasdata</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-hz2bark">hz2bark</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-hz2erb">hz2erb</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-hz2mel">hz2mel</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-I">I</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Installing-and-loading">Installing and loading</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-ismidifile">ismidifile</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-L">L</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Loading">Loading</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-M">M</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-mel2hz">mel2hz</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-MIDI-Controller-Interface">MIDI Controller Interface</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-MIDI-Device-Interface">MIDI Device Interface</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-MIDI-File-I_002fO">MIDI File I/O</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-MIDI-Functionality">MIDI Functionality</a></td><td class="printindex-index-section"><a href="#Basic-Usage-Overview">Basic Usage Overview</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midicallback">midicallback</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midicontrols">midicontrols</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-mididevice">mididevice</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-mididevinfo">mididevinfo</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midifileinfo">midifileinfo</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midifileread">midifileread</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midifilewrite">midifilewrite</a></td><td class="printindex-index-section"><a href="#MIDI-File-I_002fO">MIDI File I/O</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midiflush">midiflush</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midiid">midiid</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midimsg">midimsg</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midimsgtype">midimsgtype</a></td><td class="printindex-index-section"><a href="#Enumerations">Enumerations</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midiread">midiread</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midireceive">midireceive</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midisend">midisend</a></td><td class="printindex-index-section"><a href="#MIDI-Device-Interface">MIDI Device Interface</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-midisync">midisync</a></td><td class="printindex-index-section"><a href="#MIDI-Controller-Interface">MIDI Controller Interface</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-O">O</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Off_002dline-install">Off-line install</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Online-install">Online install</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-P">P</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-phon2sone">phon2sone</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-pinknoise">pinknoise</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-S">S</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-sone2phon">sone2phon</a></td><td class="printindex-index-section"><a href="#Domain-Conversion">Domain Conversion</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-sweeptone">sweeptone</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr><th class="index-letter-header-printindex cp-letter-header-printindex" colspan="2" id="Index_cp_letter-W">W</th></tr>
+<tr><td class="printindex-index-entry"><a href="#index-warranty">warranty</a></td><td class="printindex-index-section"><a href="#Copying">Copying</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Waveform-Generation">Waveform Generation</a></td><td class="printindex-index-section"><a href="#Basic-Usage-Overview">Basic Usage Overview</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Waveform-Generation-1">Waveform Generation</a></td><td class="printindex-index-section"><a href="#Waveform-Generation">Waveform Generation</a></td></tr>
+<tr><td class="printindex-index-entry"><a href="#index-Windows-install">Windows install</a></td><td class="printindex-index-section"><a href="#Installing-and-loading">Installing and loading</a></td></tr>
+<tr><td colspan="2"><hr></td></tr>
 </table>
-<table class="cp-letters-footer-printindex"><tr><th>Jump to: &nbsp; </th><td><a class="summary-letter-printindex" href="#Index_cp_letter-A"><b>A</b></a>
+<table class="index-letters-footer-printindex cp-letters-footer-printindex"><tr><th>Jump to: &nbsp; </th><td><a class="summary-letter-printindex" href="#Index_cp_letter-A"><b>A</b></a>
  &nbsp; 
 <a class="summary-letter-printindex" href="#Index_cp_letter-B"><b>B</b></a>
  &nbsp; 
@@ -2254,3 +2254,4 @@ first, please read <a class="url" href="http://www.gnu.org/philosophy/why-not-lg
  
 </div>
 </div>
+{% endraw %}

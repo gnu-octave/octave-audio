@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/9_pinknoise/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - pinknoise"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-pinknoise_0028n_0029"><span><code class="def-type"><var class="var">X</var> =</code> <strong class="def-name">pinknoise(<var class="var">n</var>)</strong></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-pinknoise_0028sz_0029"><span><code class="def-type"><var class="var">X</var> =</code> <strong class="def-name">pinknoise(<var class="var">sz</var>)</strong></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-pinknoise_0028sz1_002c"><span><code class="def-type"><var class="var">X</var> =</code> <strong class="def-name">pinknoise(<var class="var">sz1</var>,</strong> <code class="def-code-arguments"><var class="var">sz2</var>)</code></span></dt>
@@ -85,4 +85,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> whitenoise.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

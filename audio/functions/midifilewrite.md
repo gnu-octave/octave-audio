@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/13_midifilewrite/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midifilewrite"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midifilewrite"><span><strong class="def-name">midifilewrite</strong> <code class="def-code-arguments">(<var class="var">filename</var>, <var class="var">msgs</var>)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-midifilewrite-1"><span><strong class="def-name">midifilewrite</strong> <code class="def-code-arguments">(<var class="var">filename</var>, <var class="var">msgs</var>, <var class="var">optionname</var>, <var class="var">optionvalue</var>)</code></span></dt>
 <dd><p>Write a midifile
@@ -75,4 +75,4 @@ navigation:
 <p>None
  </p>
 <p><strong class="strong">See also:</strong> midifileread, midimsg.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

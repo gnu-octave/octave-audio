@@ -3,7 +3,7 @@ layout: "default"
 permalink: "/news/"
 title: "Audio Toolkit - News"
 pkg_name: "audio"
-version: "2.0.12"
+version: "2.0.13"
 description: "Audio and MIDI Toolbox for GNU Octave"
 navigation:
 - id: "overview"
@@ -20,6 +20,16 @@ navigation:
 ---
 <pre>
 Summary of important user-visible changes for releases of the audio package
+
+===============================================================================
+audio-2.0.13   Release Date: 2026-12-02
+===============================================================================
+
+  ** minor updates to documentation
+
+  ** octave 12 compatibility updates
+
+  ** updated unit tests
 
 ===============================================================================
 audio-2.0.12   Release Date: 2026-06-16

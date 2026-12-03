@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/12_midicontrols/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midicontrols"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midicontrols"><span><code class="def-type"><var class="var">obj</var> =</code> <strong class="def-name">midicontrols</strong> <code class="def-code-arguments">()</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-midicontrols-1"><span><code class="def-type"><var class="var">obj</var> =</code> <strong class="def-name">midicontrols</strong> <code class="def-code-arguments">(<var class="var">ctrlid</var>)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-midicontrols-2"><span><code class="def-type"><var class="var">obj</var> =</code> <strong class="def-name">midicontrols</strong> <code class="def-code-arguments">(<var class="var">ctrlid</var>, <var class="var">initialvalues</var>)</code></span></dt>
@@ -94,4 +94,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> midiread, midisync.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

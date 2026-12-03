@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/8_midisync/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midisync"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midisync"><span><strong class="def-name">midisync</strong> <code class="def-code-arguments">(<var class="var">midicontrolsObj</var>)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-midisync-1"><span><strong class="def-name">midisync</strong> <code class="def-code-arguments">(<var class="var">midicontrolsObj</var>, <var class="var">ctrlvalues</var>)</code></span></dt>
 <dd><p>Send the values of control object to the control, using <var class="var">ctrlvalues</var> values
@@ -71,4 +71,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> midicontrols.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

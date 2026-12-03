@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/8_midiread/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midiread"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midiread"><span><code class="def-type"><var class="var">val</var> =</code> <strong class="def-name">midiread</strong> <code class="def-code-arguments">(<var class="var">midicontrolsObj</var>)</code></span></dt>
 <dd><p>Read current values of midi controls
 </p> 
@@ -74,4 +74,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> midicontrols, midisync.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

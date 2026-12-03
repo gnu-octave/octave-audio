@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/10_mididevice/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - mididevice"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-mididevice"><span><code class="def-type"><var class="var">dev</var> =</code> <strong class="def-name">mididevice</strong> <code class="def-code-arguments">(<var class="var">mididev</var>)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-mididevice-1"><span><code class="def-type"><var class="var">dev</var> =</code> <strong class="def-name">mididevice</strong> <code class="def-code-arguments">(<var class="var">mididir</var>, <var class="var">mididev</var>)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-mididevice-2"><span><code class="def-type"><var class="var">dev</var> =</code> <strong class="def-name">mididevice</strong> <code class="def-code-arguments">(&quot;input&quot;, <var class="var">midiindev</var>, &quot;output&quot;, <var class="var">midioutdev</var>)</code></span></dt>
@@ -95,4 +95,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> mididevinfo.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/12_midifileread/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midifileread"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midifileread"><span><code class="def-type"><var class="var">msg</var> =</code> <strong class="def-name">midifileread</strong> <code class="def-code-arguments">(<var class="var">filename</var>, [propertyname, propertyvalue &hellip;])</code></span></dt>
 <dd><p>Read MIDI file into a midimsg
 </p>
@@ -68,4 +68,4 @@ navigation:
 <p><var class="var">msg</var> - a midimsg struct containing the messages read from the file<br>
  </p>
 <p><strong class="strong">See also:</strong> midifileinfo, midimsg.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

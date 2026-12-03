@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/7_midimsg/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midimsg"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midimsg"><span><code class="def-type"><var class="var">msg</var> =</code> <strong class="def-name">midimsg</strong> <code class="def-code-arguments">(0)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-midimsg-1"><span><code class="def-type"><var class="var">msg</var> =</code> <strong class="def-name">midimsg</strong> <code class="def-code-arguments">()</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-midimsg-2"><span><code class="def-type"><var class="var">msg</var> =</code> <strong class="def-name">midimsg</strong> <code class="def-code-arguments">(<var class="var">type</var> ....)</code></span></dt>
@@ -158,4 +158,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> midifileread, midisend, midireceive, midimsgtype.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

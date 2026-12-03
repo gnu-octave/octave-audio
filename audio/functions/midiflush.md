@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/9_midiflush/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - midiflush"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-midiflush"><span><strong class="def-name">midiflush</strong> <code class="def-code-arguments">(<var class="var">dev</var>)</code></span></dt>
 <dd><p>Flush the receive buffers on a midi device
 </p>
@@ -67,4 +67,4 @@ navigation:
  
 
 <p><strong class="strong">See also:</strong> mididevice, midireceive.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/9_phon2sone/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - phon2sone"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-phon2sone"><span><code class="def-type"><var class="var">sone</var> =</code> <strong class="def-name">phon2sone</strong> <code class="def-code-arguments">(<var class="var">phon</var>)</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-phon2sone-1"><span><code class="def-type"><var class="var">sone</var> =</code> <strong class="def-name">phon2sone</strong> <code class="def-code-arguments">(<var class="var">phon</var>, <var class="var">standard</var>)</code></span></dt>
 <dd><p>Convert from phon to sone
@@ -78,4 +78,4 @@ navigation:
 </p>
 <p>https://sengpielaudio.com/calculatorSonephon.htm
 </p>
-</dd></dl>
+</dd></dl>{% endraw %}

@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/11_mididevinfo/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - mididevinfo"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-mididevinfo"><span><code class="def-type"><var class="var">devlist</var> =</code> <strong class="def-name">mididevinfo</strong> <code class="def-code-arguments">()</code></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-mididevinfo-1"><span><strong class="def-name">mididevinfo</strong> <code class="def-code-arguments">()</code></span></dt>
 <dd><p>Retrieve the midi devices detected within the system.
@@ -104,4 +104,4 @@ navigation:
 
 
 <p><strong class="strong">See also:</strong> mididevice.
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

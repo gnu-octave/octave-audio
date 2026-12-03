@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/19_dspAudioFileReader/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - dsp.AudioFileReader"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-dsp_002eAudioFileReader"><span><strong class="def-name">dsp.AudioFileReader</strong></span></dt>
 <dd><p>Read audio samples from a audio file
  </p></dd></dl>
@@ -154,4 +154,4 @@ navigation:
 </p>
 <h4 class="subsubheading" id="Outputs-3"><span>Outputs</span></h4>
 <p><var class="var">tf</var> -  true if at end of file and data has been iterated playcount times
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

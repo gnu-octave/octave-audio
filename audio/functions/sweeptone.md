@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/9_sweeptone/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - sweeptone"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-sweeptone_0028_0029"><span><code class="def-type"><var class="var">excitation</var> =</code> <strong class="def-name">sweeptone()</strong></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-sweeptone_0028sweepduration_0029"><span><code class="def-type"><var class="var">excitation</var> =</code> <strong class="def-name">sweeptone(<var class="var">sweepduration</var>)</strong></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-sweeptone_0028sweepduration_002c"><span><code class="def-type"><var class="var">excitation</var> =</code> <strong class="def-name">sweeptone(<var class="var">sweepduration</var>,</strong> <code class="def-code-arguments"><var class="var">silenceduration</var>)</code></span></dt>
@@ -100,4 +100,4 @@ navigation:
   <cite class="cite">Advancements in Impulse Response Measurements by Sine Sweeps.</cite>
  Presented at the Audio Engineering Society 122nd Convention, Vienna, Austria, 2007.
 </p>
-</dd></dl>
+</dd></dl>{% endraw %}

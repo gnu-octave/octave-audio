@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/15_audioOscillator/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - audioOscillator"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-audioOscillator"><span><strong class="def-name">audioOscillator</strong></span></dt>
 <dd><p>Generate sine, sawtool and square waveforms
  </p></dd></dl>
@@ -142,4 +142,4 @@ navigation:
 </p>
 <h4 class="subsubheading" id="Outputs-2"><span>Outputs</span></h4>
 <p>None
- </p></dd></dl>
+ </p></dd></dl>{% endraw %}

@@ -2,7 +2,7 @@
 layout: "default"
 permalink: "/functions/13_audioEnvelope/"
 pkg_name: "audio"
-pkg_version: "2.0.12"
+pkg_version: "2.0.13"
 pkg_description: "Audio and MIDI Toolbox for GNU Octave"
 title: "Audio Toolkit - audioEnvelope"
 category: "Audio File I/O"
@@ -49,7 +49,7 @@ navigation:
   name: "Manual"
   url: "/manual"
 ---
-<dl class="first-deftypefn def-block">
+{% raw %}<dl class="first-deftypefn def-block">
 <dt class="deftypefn def-line" id="index-audioEnvelope_0028audiodata_0029"><span><code class="def-type">[<var class="var">minenv</var> ,<var class="var">maxenv</var>, <var class="var">loc</var>, <var class="var">fs</var>] =</code> <strong class="def-name">audioEnvelope(audiodata)</strong></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-audioEnvelope_0028filename_0029"><span><code class="def-type">[<var class="var">minenv</var> ,<var class="var">maxenv</var>, <var class="var">loc</var>, <var class="var">fs</var>] =</code> <strong class="def-name">audioEnvelope(filename)</strong></span></dt>
 <dt class="deftypefnx def-cmd-deftypefn def-line" id="index-audioEnvelope_0028_005f_005f_005f_002c"><span><code class="def-type">[<var class="var">minenv</var> ,<var class="var">maxenv</var>, <var class="var">loc</var>, <var class="var">fs</var>] =</code> <strong class="def-name">audioEnvelope(___,</strong> <code class="def-code-arguments"><var class="var">propname</var>, <var class="var">propvalue</var> &hellip;)</code></span></dt>
@@ -86,4 +86,4 @@ navigation:
 </p>
 <p><var class="var">fs</var> - Sample rate. If the input is audiodata, and no sample rate option was provided, fs will be 1.
 </p>
-</dd></dl>
+</dd></dl>{% endraw %}
